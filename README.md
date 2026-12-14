@@ -1,32 +1,49 @@
-<div align="center">
 Cao Nguyen Tung Duong
 Backend Engineer · .NET Developer
-Building reliable backend systems with clean, maintainable code.
-![GitHub](https://img.shields.io/badge/GitHub-cntduongg-181717?style=flat&logo=github)
-![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)
-</div>
+Backend-focused developer working primarily with C#, ASP.NET
+Core, and PostgreSQL. I also have working knowledge of frontend
+and mobile development.
 ---
-About Me
-I'm a backend-focused developer with hands-on experience in C#, ASP.NET Core, and PostgreSQL. I also work with frontend and mobile technologies when needed.
-I enjoy solving backend challenges, improving application performance, and building reliable services.
-Tech Stack
+Technical Skills
 Languages
-`C#` · `TypeScript` · `JavaScript` · `SQL`
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 Backend
-`ASP.NET Core` · `Entity Framework Core` · `RESTful APIs`
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![REST](https://img.shields.io/badge/RESTful_APIs-333333?style=flat-square)
 Database
-`PostgreSQL`
+<figure>
+<img
+src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white"
+alt="PostgreSQL" />
+<figcaption aria-hidden="true">PostgreSQL</figcaption>
+</figure>
 Frontend & Mobile
-`React` · `React Native` · `Tailwind CSS` · `HTML` · `CSS`
-Tools & DevOps
-`Git` · `Docker` · `GitHub Actions` · `Claude Code`
-What I'm Working Toward
-My goal is to grow as a Backend Engineer, deepen my expertise in the .NET ecosystem, and strengthen my ability to design systems that are:
-Reliable — handling failures and edge cases gracefully.
-Performant — making efficient use of databases and application resources.
-Maintainable — keeping code clear, testable, and easy to evolve.
-I'm especially interested in backend architecture, API design, database performance, and system reliability.
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ---
-<div align="center">
-Ho Chi Minh City, Vietnam · Email · GitHub
-</div>
+Career Goals
+I want to continue growing as a Backend Engineer, deepen my
+expertise in the .NET ecosystem, and become better at designing backend
+systems that are:
+Reliable — handling failures and edge cases gracefully.
+Performant — making efficient use of databases and application
+resources.
+Maintainable — clear, testable, and easy to evolve.
+I’m particularly interested in backend architecture, API design,
+database performance, and system reliability.
+---
+Contact
+Email: cntduongg.9@gmail.com
+GitHub: github.com/cntduongg
+Location: Ho Chi Minh City, Vietnam
